@@ -2,7 +2,7 @@
 
 ### Brief introduction
 ```
-    MKS Robin Nano is a powerful 32-bit 3D printer control board with STM32F407VGT6. 
+    MKS Robin Nano V3 is a powerful 32-bit 3D printer control board with STM32F407VGT6. 
     Support Marlin2.0. 
     Support MKS TS35 touch Screens. 
     Support MKS H43 touch Screens.
