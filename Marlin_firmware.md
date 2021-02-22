@@ -13,10 +13,6 @@ After install VScode, you should download the Marlin source code. There are thre
 - You can download official marlin from here [Marlin 2.x.x](https://marlinfw.org/meta/download/),
 we usually download the firmware LATEST RELEASE, just below the word DOWNLOAD. There, click on the 2.0.x.zip link.
 
-- In the future you can use MKS TOOL to download marlin from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),
-You can directly configure the firmware with the desired parameters from your browser and download it later.
-
-
 # Configure and compile
     - platformio.ini： "default_envs = **mks_robin_nano_v3_usb_flash_drive_msc**"
     - Configuration.h: "#define MOTHERBOARD **BOARD_MKS_ROBIN_NANO_V3**"
