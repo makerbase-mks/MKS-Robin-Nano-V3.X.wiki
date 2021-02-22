@@ -15,7 +15,7 @@
 # Contents
 - Hardware description
   - [Wiring Pinout and Size](Wiring_Pinout_and_Size)
-  - [Comparison Nano V1.x and V2.x](Comparison)
+  - [Comparison Nano V2.x and V3.x](Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
   - [MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
