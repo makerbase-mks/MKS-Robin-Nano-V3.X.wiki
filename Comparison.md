@@ -1,2 +1,2 @@
 # MKS Robin Nano V2.0 and MKS Robin Nano V3.0 Comparison
-![](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/Compare_NanoV2_and_NanoV3.jpg)
+![](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/Compare_NanoV2_and_NanoV3.jpg
