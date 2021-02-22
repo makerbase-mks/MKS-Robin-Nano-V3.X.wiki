@@ -2,13 +2,15 @@
 
 ### Brief introduction
 ```
-          MKS Robin Nano is a powerful 32-bit 3D printer control board with STM32F407VGT6. 
-          Support Marlin2.0. 
-          Support MKS TS35 touch Screens. 
-          Support MKS H43 touch Screens.
-          The motherboard integrates 5 AXIS interface, hot bed, 2 heating heads, 3 NTC100K. 
-          Support TMC UART and SPI mode. 
-          Support MKS Robin WIFI for cloud printing and supports firmware update by SD card…
+    MKS Robin Nano is a powerful 32-bit 3D printer control board with STM32F407VGT6. 
+    Support Marlin2.0. 
+    Support MKS TS35 touch Screens. 
+    Support MKS H43 touch Screens.
+    The motherboard integrates 5 AXIS interface, hot bed, 2 heating heads, 3 NTC100K. 
+    Support TMC UART and SPI mode. 
+    Support MKS Robin WIFI for cloud printing and supports firmware update by SD card and usb-disk.
+    Support SD card and usb-disk multimedia storage. 
+    Support usb vcp and msc.
 ```
 # Contents
 - Hardware description
