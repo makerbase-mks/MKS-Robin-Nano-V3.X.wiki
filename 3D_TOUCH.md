@@ -51,7 +51,7 @@
     -  Configuration.h：#define NOZZLE_TO_PROBE_OFFSET { 10, 10, 0 } //Measure probe to nozzle offset
 
 - 9.Set distance between probe and the edge of the hotbed to prevent the probe from exceeding the hotbed
-    -  Configuration.h：#define MIN_PROBE_EDGE 10
+    -  Configuration.h：#define PROBING_MARGIN 10
 
 - 10.Enable leveling range
     -  Configuration_adv.h
