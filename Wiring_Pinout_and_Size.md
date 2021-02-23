@@ -10,17 +10,17 @@ MKS Robin Wifi, SD_EXT, TF card, USB-Disk, USB
 ```
 
 # Board display
-![MKS_Robin_Nano_V3](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/MKS_Robin_Nano_V3.jpg)
+![MKS_Robin_Nano_V3](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/main/hardware/Image-V3/MKS_Robin_Nano_V3.jpg)
 
 # Size
-![MKS_Robin_Nano_V3_SIZE](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/MKS_Robin_Nano_V3_SIZE.jpg)
-![MKS_TS35_SIZE](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/MKS_TS35_SIZE.png)
+![MKS_Robin_Nano_V3_SIZE](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/main/hardware/Image-V3/MKS_Robin_Nano_V3_SIZE.jpg)
+![MKS_TS35_SIZE](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/main/hardware/Image-V3/MKS_TS35_SIZE.png)
 
 # Pin map
-![MKS_Robin_Nano_V3_PIN](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/MKS_Robin_Nano_V3_PIN.png)
+![MKS_Robin_Nano_V3_PIN](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/main/hardware/Image-V3/MKS_Robin_Nano_V3_PIN.png)
 
 # Board wiring diagram
-![MKS_Robin_Nano_V3_WIRING](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/master/hardware/Image-V3/MKS_Robin_Nano_V3_WIRING.jpg)
+![MKS_Robin_Nano_V3_WIRING](https://github.com/makerbase-mks/MKS-Robin-Nano-V3/blob/main/hardware/Image-V3/MKS_Robin_Nano_V3_WIRING.jpg)
 
 # Note
 - Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
