@@ -16,7 +16,7 @@
     - Enable #define FILAMENT_RUNOUT_SENSOR
     - Enable #define NOZZLE_PARK_FEATURE
   
-  - In pins_MKS_ROBIN_NANO_V2.h
+  - In pins_MKS_ROBIN_NANO_V3.h
     - Add #define FIL_RUNOUT_PIN     PA4 //You can change to other pin
 
   - In confiuration_adv.h
