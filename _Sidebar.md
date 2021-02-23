@@ -14,4 +14,4 @@
 - [Video Tutorials](Video_Tutorials)
 - FAQ
   - [About white screen](TS35_white_screen_problem)
-  - [multi-extruder with](multi extruder_with_singlenozzle)
+  - [multi-extruder with singlenozzle](multi-extruder_with_singlenozzle)
