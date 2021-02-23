@@ -36,7 +36,7 @@
     -  Configuration.h： #define NUM_SERVOS 1 
 
 - 4.Set pin port for servos
-    -  pins_MKS_ROBIN_NANO_V2.h： #define SERVO0_PIN          PA8
+    -  pins_MKS_ROBIN_NANO_V3.h： #define SERVO0_PIN          PA8
 
 - 5.Enable  EEPROM_SETTINGS for store parameters 
     -  Configuration.h：  #define EEPROM_SETTINGS  
