@@ -12,7 +12,6 @@
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
-- [Edward Braiman's Video](Edward_Tutorials)
 - FAQ
   - [About white screen](TS35_white_screen_problem)
   - [multi-extruder with
