@@ -23,7 +23,7 @@
     - Enable #define ADVANCED_PAUSE_FEATURE
 
 # Use MKS UI with MKS TS35
-  ## MKS Robin Nano V2 Firmware settings
+  ## MKS Robin Nano V3 Firmware settings
   - In pins_MKS_ROBIN_NANO_V3.h
   ```
     #define MT_DET_1_PIN                        PA4   // LVGL UI FILAMENT RUNOUT1 PIN
