@@ -77,6 +77,7 @@
       -  Enable: #define Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN
       -  Enable: #define Z_SAFE_HOMING
       -  Disable: //#define Z_MIN_PROBE_PIN PC4   //Z-MAX
+      -  Disable: //#define USE_ZMAX_PLUG
 
 # Adjust Z offset
 -  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
