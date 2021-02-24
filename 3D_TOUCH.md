@@ -36,7 +36,7 @@
     -  Configuration.h： #define NUM_SERVOS 1 
 
 - 4.Set pin port for servos
-    -  pins_MKS_ROBIN_NANO_V3.h： #define SERVO0_PIN          PA8
+    -  pins_MKS_ROBIN_NANO_V2.h： #define SERVO0_PIN          PA8
 
 - 5.Enable  EEPROM_SETTINGS for store parameters 
     -  Configuration.h：  #define EEPROM_SETTINGS  
@@ -80,11 +80,22 @@
       -  Disable: //#define USE_ZMAX_PLUG
 
 # Adjust Z offset
--  Z offset is required accurate,the measured value may not be accurate enough, so Z offset adjustment is needed
--  If the distance between nozzle and hotbed is too large, Z offset (negative) need increase, such as: - 0.68 -- > - 1.25
--  If the distance between nozzle and hotbed is too small, Z offset (negative) needs to be reduced
--  After adjustment, store settings, load settings ,and test again
--  Test several times to ensure that the value of Z offset is appropriate
+
+### For CLASSIC UI and COLOR UI, please refer to [LCD12864 3dtouch](https://www.youtube.com/watch?v=r2A0b7XQEaI)
+### The following steps are only applicable to LVGL UI:
+1. To set the auto leveling command, go to **Settings->Config->Leveling settings->AutoLeveling command settings:**
+![set_leveling_command](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/leveling_command.png)
+
+2.Enter the **Tool** interface, click the **AutoLevel** button, the screen jumps to the auto leveling prompt page:
+![Auto_leveling_tips](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/Auto_leveling_tips.png)
+
+3.After leveling is completed, the nozzle moves to the middle of the platform, and a folded A4 paper is placed under the nozzle:
+![Adjust](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/Adjust.png)
+
+4.After the leveling is completed, the screen jumps to the **bl_touch_settings** interface, and the height of the z-axis can be adjusted to make dragging the paper have a little resistance. Click the **Save** button, wait for the machine to be idle, click the **Test** button, wait for the machine to reach the middle of the platform, and drag the paper. If the paper is too tight or too loose, continue to click the "+" or "-" button to adjust the z-axis height, so that the dragging paper has a little resistance click **Save**, then wait for the machine to be idle, and click **Test** until the test result is correct.
+![Zoffset](https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/Image-V3/Zoffset.png)
+
+5.After the test result is normal, perform a print test. If you need to fine-tune the print, you can enter **Operation->babystepping** to adjust the z-axis height.
 
 # How to use it
 -  After a successful autolevel, save  parameters, no need level again
