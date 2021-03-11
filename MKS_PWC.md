@@ -13,7 +13,7 @@
   #ifdef MKSPWC
     #define SUICIDE_PIN                       PB2   // Enable MKSPWC SUICIDE PIN
     #define SUICIDE_PIN_INVERTING             false // Enable MKSPWC PIN STATE
-    #define KILL_PIN                          PA2   // Enable MKSPWC DET PIN
+    #define KILL_PIN                          PA13   // Enable MKSPWC DET PIN
     #define KILL_PIN_STATE                    true  // Enable MKSPWC PIN STATE
   #endif 
   ```
