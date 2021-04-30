@@ -25,7 +25,7 @@
   - Set #define PLR_ENABLED_DEFAULT      true
   - Enable #define BACKUP_POWER_SUPPLY
   - Set #define POWER_LOSS_ZRAISE            20 //mm,can change up to 200
-  - Set #define POWER_LOSS_PIN             PA2
+  - Set #define POWER_LOSS_PIN             PA13//PW_DET
   - Set #define POWER_LOSS_STATE           HIGH
 
 # How to use
