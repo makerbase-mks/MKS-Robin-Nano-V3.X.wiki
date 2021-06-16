@@ -20,14 +20,15 @@
 - Configuring the hardware
   - [MKS TMC2209/2225/2208](Drivers_MKS_TMC2209_2225_2208)
   - [MKS TS35](Display_MKS_TS35)
-  - [LCD12864](Display_LCD12864)
   - [MKS Robin WIFI](Use-MKS_Robin_WIFI-on-Robin-Nano)
   - [3D Touch](3D_TOUCH)
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
-- [Video Tutorials](Video_Tutorials)
-- [Edward Braiman's Video](Edward_Tutorials)
+- Video Tutorials
+  - [MKS Robin Nano V3 Overview](https://www.youtube.com/watch?v=LptEjsN6TwQ)
+  - [Use on Creality Ender3](https://www.youtube.com/watch?v=VeT12uUBb2g&t=139s)
+  - [Use with 3DTouch](https://www.youtube.com/watch?v=YhSYDavYRYs)
 - FAQ
   - [About white screen](TS35_white_screen_problem)
   - [multi-extruder with singlenozzle](multi-extruder_with_singlenozzle)
