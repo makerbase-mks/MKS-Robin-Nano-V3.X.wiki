@@ -14,16 +14,19 @@ After install VScode, you should download the Marlin source code. There are thre
 we usually download the firmware LATEST RELEASE, just below the word DOWNLOAD. There, click on the 2.0.x.zip link.
 
 # Configure and compile
-    - platformio.ini： "default_envs = **mks_robin_nano_v3_usb_flash_drive_msc**"
-    - Configuration.h: "#define MOTHERBOARD **BOARD_MKS_ROBIN_NANO_V3**"
-    - Configuration.h: "#define SERIAL_PORT **-1**" // for communication with USB
-    - Configuration.h: "#define TFT_LVGL_UI" for MKS TS35 display
-    - Configuration.h: "#define TOUCH_SCREEN" for MKS TS35 touch
-    - Configuation_adv.h: 
-      Now you can either use the TF card or USB disk, use TF card:
-      // #define USB_FLASH_DRIVE_SUPPORT
-      Use USB disk:
-      #define USB_FLASH_DRIVE_SUPPORT
+*      platformio.ini： 
+         default_envs = mks_robin_nano_v3_usb_flash_drive_msc
+*      Configuration.h: 
+         #define MOTHERBOARD BOARD_MKS_ROBIN_NANO_V3
+         #define SERIAL_PORT -1 // for communication with USB
+         #define TFT_LVGL_UI // for MKS TS35 display
+         #define TOUCH_SCREEN // for MKS TS35 touch
+*      Configuation_adv.h: 
+         After 2021.6.7, you can use the multi-volume function.
+         Use the TF card and USB disk together:
+             #define USB_FLASH_DRIVE_SUPPORT
+         Only use TF card:
+             // #define USB_FLASH_DRIVE_SUPPORT
 
 # Update marlin firmware
 - After compile marlin firmware, copy "**Robin_nano_v3.bin**" file and **assets** folder to root directory of TF card or usb-disk[from: Marlin -> .pio - > build -> mks_robin_nano_v3_usb_flash_drive_msc]
