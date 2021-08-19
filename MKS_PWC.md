@@ -7,6 +7,7 @@
 # Wiring
 - MKS PWC's PW_OFF connect to Robin Nano V3's PW_OFF
 - MKS PWC's PW_DET connect to Robin Nano V3's PW_DET
+- Tips: PW_OFF's and PW_DET's Red cable doesn't connect to anything , green cable connect to signal, black cable connect to GND
 
 # Firmware setting
   - In Configuration.h file
